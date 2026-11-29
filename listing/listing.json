@@ -1,0 +1,6 @@
+{
+ "description": "Tournament broadcast overlays for esports and competitive streams: a scoreboard with team logos, a series score and a round clock, a versus card, a map pick and ban board, caster lower thirds, a bracket card, alerts, chat, recent events and a prize-pool goal, in slanted bars with team colours.",
+ "links": {
+  "source": "https://github.com/Lightair-Project/lightair-widgets-match-day"
+ }
+}
