@@ -1,0 +1,46 @@
+@font-face{font-family:'Saira Condensed';src:url(fonts/saira-condensed-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Saira Condensed';src:url(fonts/saira-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Saira Condensed';src:url(fonts/saira-condensed-800-latin.woff) format('woff');font-weight:800;font-style:normal;font-display:block}
+@font-face{font-family:'Saira';src:url(fonts/saira-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Saira';src:url(fonts/saira-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Match Day: slanted bars, team colours, Saira Condensed for display and Saira for small text. */
+:root { --ang: 12deg; --s: 1; --po: .9; --ac: #C6FF3D; --ca: #FF6B2C; --cb: #22D3EE; }
+html, body { width: 100%; height: 100%; }
+.w { font-family: 'Saira', sans-serif; color: #F4F7FF; position: relative; width: 100%; height: 100%; overflow: hidden; }
+.disp { font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; }
+.lbl { font-family: 'Saira Condensed', sans-serif; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 16px; color: #9AA7C7; }
+.mono { font-variant-numeric: tabular-nums; }
+.pl { background: rgb(11 17 36 / var(--po)); border: 1px solid #26324F; box-sizing: border-box; }
+.blk { transform: skewX(calc(var(--ang) * -1)); box-sizing: border-box; }
+.in { transform: skewX(var(--ang)); height: 100%; display: flex; align-items: center; box-sizing: border-box; }
+.tg { font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: .08em; padding: 0 6px; line-height: 20px; background: #26324F; color: #F4F7FF; text-align: center; box-sizing: border-box; white-space: nowrap; flex: none; text-transform: uppercase; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cut { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%, 0 100%); }
+/* a block wipes in along its slant, left to right (220 ms, staggered 60 ms by --i) and back out
+   (180 ms); with .reduce-motion it fades in 150 ms instead */
+.wp { clip-path: inset(0 100% 0 0); transition: clip-path 180ms ease-in; }
+.on .wp, .wp.on { clip-path: inset(0 0 0 0); transition: clip-path 220ms ease-out calc(var(--i, 0) * 60ms); }
+.reduce-motion .wp { clip-path: none; opacity: 0; transition: opacity 150ms ease !important; }
+.reduce-motion .on .wp, .reduce-motion .wp.on { opacity: 1; transition-delay: 0ms !important; }
+
+.cols { position: absolute; left: 18px; top: 0; width: 864px; height: 160px; display: flex; gap: 20px; }
+.col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.col.none { display: none; }
+.top { height: 44px; background: var(--ac); color: #0A0F1E; flex: none; }
+.top .in { padding: 0 26px; font-size: 24px; letter-spacing: .08em; justify-content: flex-start; white-space: nowrap; }
+.nmb { flex: 1; min-height: 0; }
+.nmb .in { padding: 0 26px; font-size: calc(var(--s) * 64px); justify-content: flex-start; white-space: nowrap; overflow: hidden; }
+.in > span, .in { min-width: 0; }

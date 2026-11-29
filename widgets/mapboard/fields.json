@@ -1,0 +1,106 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Map veto",
+  "group": "Veto"
+ },
+ "bestOf": {
+  "type": "dropdown",
+  "label": "Best of",
+  "value": "3",
+  "options": {
+   "1": "1",
+   "3": "3",
+   "5": "5"
+  },
+  "group": "Veto"
+ },
+ "maps": {
+  "type": "textfield",
+  "label": "Maps in order (up to 7, each as Map name: ban A, pick B or decider; a line with only a name is still open)",
+  "value": "Cinder Yard: ban A\nOld Quarry: ban B\nGlasshouse: pick A\nHarbor Nine: pick B\nSalt Flats: ban A\nOrbit Dock: ban B\nMirror Lake: decider",
+  "group": "Veto"
+ },
+ "teamAColour": {
+  "type": "colorpicker",
+  "label": "Team A colour",
+  "value": "#FF6B2C",
+  "group": "Veto"
+ },
+ "teamBColour": {
+  "type": "colorpicker",
+  "label": "Team B colour",
+  "value": "#22D3EE",
+  "group": "Veto"
+ },
+ "banLabel": {
+  "type": "text",
+  "label": "Ban tag",
+  "value": "BAN",
+  "group": "Veto"
+ },
+ "pickLabel": {
+  "type": "text",
+  "label": "Pick tag (the map number follows)",
+  "value": "MAP",
+  "group": "Veto"
+ },
+ "deciderLabel": {
+  "type": "text",
+  "label": "Decider tag",
+  "value": "DECIDER",
+  "group": "Veto"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "Finished line",
+  "value": "Veto complete",
+  "group": "Veto"
+ },
+ "liveText": {
+  "type": "text",
+  "label": "In progress line",
+  "value": "Veto live",
+  "group": "Veto"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF3D",
+  "group": "Look"
+ },
+ "slant": {
+  "type": "slider",
+  "label": "Slant angle",
+  "value": 12,
+  "min": 0,
+  "max": 20,
+  "step": 1,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

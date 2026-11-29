@@ -1,0 +1,80 @@
+{
+ "maxMessages": {
+  "type": "number",
+  "label": "Messages kept",
+  "value": 8,
+  "min": 1,
+  "max": 20,
+  "group": "Chat"
+ },
+ "lifetime": {
+  "type": "number",
+  "label": "Hide a message after (seconds; 0 keeps)",
+  "value": 0,
+  "min": 0,
+  "group": "Chat"
+ },
+ "showPlatform": {
+  "type": "checkbox",
+  "label": "Show the platform",
+  "value": true,
+  "group": "Chat"
+ },
+ "showBadges": {
+  "type": "checkbox",
+  "label": "Show role tags (host, mod, VIP, sub)",
+  "value": true,
+  "group": "Chat"
+ },
+ "hideCommands": {
+  "type": "checkbox",
+  "label": "Hide commands (!word)",
+  "value": true,
+  "group": "Chat"
+ },
+ "hideUsers": {
+  "type": "text",
+  "label": "Hide these users (commas)",
+  "value": "",
+  "group": "Chat"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF3D",
+  "group": "Look"
+ },
+ "slant": {
+  "type": "slider",
+  "label": "Slant angle",
+  "value": 12,
+  "min": 0,
+  "max": 20,
+  "step": 1,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Recent events",
+  "group": "Recent"
+ },
+ "liveText": {
+  "type": "text",
+  "label": "Live word",
+  "value": "Live",
+  "group": "Recent"
+ },
+ "kinds": {
+  "type": "dropdown",
+  "label": "Show",
+  "value": "all",
+  "options": {
+   "all": "Everything",
+   "money": "Donations and cheers",
+   "subs": "Subscriptions",
+   "follows": "Follows"
+  },
+  "group": "Recent"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Rows",
+  "value": 6,
+  "min": 1,
+  "max": 6,
+  "step": 1,
+  "group": "Recent"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "Empty state",
+  "value": "No events yet",
+  "group": "Recent"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF3D",
+  "group": "Look"
+ },
+ "slant": {
+  "type": "slider",
+  "label": "Slant angle",
+  "value": 12,
+  "min": 0,
+  "max": 20,
+  "step": 1,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

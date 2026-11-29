@@ -1,0 +1,130 @@
+{
+ "teamAName": {
+  "type": "text",
+  "label": "Team A name",
+  "value": "Ember Foxes",
+  "group": "Teams"
+ },
+ "teamBName": {
+  "type": "text",
+  "label": "Team B name",
+  "value": "Tide Wardens",
+  "group": "Teams"
+ },
+ "teamAColour": {
+  "type": "colorpicker",
+  "label": "Team A colour",
+  "value": "#FF6B2C",
+  "group": "Teams"
+ },
+ "teamBColour": {
+  "type": "colorpicker",
+  "label": "Team B colour",
+  "value": "#22D3EE",
+  "group": "Teams"
+ },
+ "teamALogo": {
+  "type": "image-input",
+  "label": "Team A logo (empty: a stand-in emblem)",
+  "value": "",
+  "group": "Teams"
+ },
+ "teamBLogo": {
+  "type": "image-input",
+  "label": "Team B logo (empty: a stand-in emblem)",
+  "value": "",
+  "group": "Teams"
+ },
+ "recordLabel": {
+  "type": "text",
+  "label": "Record word",
+  "value": "Record",
+  "group": "Match"
+ },
+ "recordA": {
+  "type": "text",
+  "label": "Team A record",
+  "value": "5-1",
+  "group": "Match"
+ },
+ "recordB": {
+  "type": "text",
+  "label": "Team B record",
+  "value": "4-2",
+  "group": "Match"
+ },
+ "stage": {
+  "type": "text",
+  "label": "Stage",
+  "value": "Semifinal",
+  "group": "Match"
+ },
+ "bestOf": {
+  "type": "dropdown",
+  "label": "Best of",
+  "value": "3",
+  "options": {
+   "1": "1",
+   "3": "3",
+   "5": "5"
+  },
+  "group": "Match"
+ },
+ "mapLine": {
+  "type": "text",
+  "label": "Map line",
+  "value": "Map 1 · Glasshouse",
+  "group": "Match"
+ },
+ "show": {
+  "type": "button",
+  "label": "Show",
+  "value": "",
+  "group": "Match"
+ },
+ "hide": {
+  "type": "button",
+  "label": "Hide",
+  "value": "",
+  "group": "Match"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF3D",
+  "group": "Look"
+ },
+ "slant": {
+  "type": "slider",
+  "label": "Slant angle",
+  "value": 12,
+  "min": 0,
+  "max": 20,
+  "step": 1,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

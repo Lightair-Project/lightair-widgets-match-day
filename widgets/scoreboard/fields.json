@@ -1,0 +1,192 @@
+{
+ "homeName": {
+  "type": "text",
+  "label": "Team A name",
+  "value": "Ember Foxes",
+  "group": "Teams"
+ },
+ "awayName": {
+  "type": "text",
+  "label": "Team B name",
+  "value": "Tide Wardens",
+  "group": "Teams"
+ },
+ "homeColor": {
+  "type": "colorpicker",
+  "label": "Team A colour",
+  "value": "#FF6B2C",
+  "group": "Teams"
+ },
+ "awayColor": {
+  "type": "colorpicker",
+  "label": "Team B colour",
+  "value": "#22D3EE",
+  "group": "Teams"
+ },
+ "homeLogo": {
+  "type": "image-input",
+  "label": "Team A logo (empty: a stand-in emblem)",
+  "value": "",
+  "group": "Teams"
+ },
+ "awayLogo": {
+  "type": "image-input",
+  "label": "Team B logo (empty: a stand-in emblem)",
+  "value": "",
+  "group": "Teams"
+ },
+ "homeUp": {
+  "type": "button",
+  "label": "Team A +1",
+  "value": "",
+  "group": "Score"
+ },
+ "homeDown": {
+  "type": "button",
+  "label": "Team A −1",
+  "value": "",
+  "group": "Score"
+ },
+ "awayUp": {
+  "type": "button",
+  "label": "Team B +1",
+  "value": "",
+  "group": "Score"
+ },
+ "awayDown": {
+  "type": "button",
+  "label": "Team B −1",
+  "value": "",
+  "group": "Score"
+ },
+ "resetScore": {
+  "type": "button",
+  "label": "Scores to 0",
+  "value": "",
+  "group": "Score"
+ },
+ "bestOf": {
+  "type": "dropdown",
+  "label": "Best of",
+  "value": "3",
+  "options": {
+   "1": "1",
+   "3": "3",
+   "5": "5"
+  },
+  "group": "Series"
+ },
+ "seriesAUp": {
+  "type": "button",
+  "label": "Team A wins a map",
+  "value": "",
+  "group": "Series"
+ },
+ "seriesADown": {
+  "type": "button",
+  "label": "Team A map −1",
+  "value": "",
+  "group": "Series"
+ },
+ "seriesBUp": {
+  "type": "button",
+  "label": "Team B wins a map",
+  "value": "",
+  "group": "Series"
+ },
+ "seriesBDown": {
+  "type": "button",
+  "label": "Team B map −1",
+  "value": "",
+  "group": "Series"
+ },
+ "seriesReset": {
+  "type": "button",
+  "label": "Series to 0",
+  "value": "",
+  "group": "Series"
+ },
+ "periodLabel": {
+  "type": "text",
+  "label": "Round name",
+  "value": "Round",
+  "group": "Round and clock"
+ },
+ "periodUp": {
+  "type": "button",
+  "label": "Next round",
+  "value": "",
+  "group": "Round and clock"
+ },
+ "showClock": {
+  "type": "checkbox",
+  "label": "Show the round clock",
+  "value": true,
+  "group": "Round and clock"
+ },
+ "roundSeconds": {
+  "type": "number",
+  "label": "Round length (seconds; 0 counts up)",
+  "value": 100,
+  "min": 0,
+  "max": 3600,
+  "group": "Round and clock"
+ },
+ "clockStart": {
+  "type": "button",
+  "label": "Start clock",
+  "value": "",
+  "group": "Round and clock"
+ },
+ "clockPause": {
+  "type": "button",
+  "label": "Pause clock",
+  "value": "",
+  "group": "Round and clock"
+ },
+ "clockReset": {
+  "type": "button",
+  "label": "Reset clock",
+  "value": "",
+  "group": "Round and clock"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF3D",
+  "group": "Look"
+ },
+ "slant": {
+  "type": "slider",
+  "label": "Slant angle",
+  "value": 12,
+  "min": 0,
+  "max": 20,
+  "step": 1,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

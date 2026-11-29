@@ -1,0 +1,53 @@
+{
+ "id": "io.github.lightair-project.match-day",
+ "name": "Match Day",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "Tournament broadcast overlays for esports and competitive streams: a scoreboard with team logos, a series score and a round clock, a versus card, a map pick and ban board, caster lower thirds, a bracket card, alerts, chat, recent events and a prize-pool goal, in slanted bars with team colours.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/scoreboard"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/versus"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/mapboard"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/lower-third"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/bracket"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  }
+ ]
+}

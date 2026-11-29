@@ -1,0 +1,90 @@
+{
+ "casterA": {
+  "type": "text",
+  "label": "Caster 1 name",
+  "value": "Zephyr",
+  "group": "Casters"
+ },
+ "roleA": {
+  "type": "text",
+  "label": "Caster 1 role",
+  "value": "Play by play",
+  "group": "Casters"
+ },
+ "casterB": {
+  "type": "text",
+  "label": "Caster 2 name (empty: only the first shows)",
+  "value": "Marrow",
+  "group": "Casters"
+ },
+ "roleB": {
+  "type": "text",
+  "label": "Caster 2 role",
+  "value": "Analyst",
+  "group": "Casters"
+ },
+ "show": {
+  "type": "button",
+  "label": "Show",
+  "value": "",
+  "group": "Casters"
+ },
+ "hide": {
+  "type": "button",
+  "label": "Hide",
+  "value": "",
+  "group": "Casters"
+ },
+ "autoHide": {
+  "type": "number",
+  "label": "Hide after (seconds; 0 stays)",
+  "value": 8,
+  "min": 0,
+  "group": "Casters"
+ },
+ "showOnLoad": {
+  "type": "checkbox",
+  "label": "Show when it comes on air",
+  "value": true,
+  "group": "Casters"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#C6FF3D",
+  "group": "Look"
+ },
+ "slant": {
+  "type": "slider",
+  "label": "Slant angle",
+  "value": 12,
+  "min": 0,
+  "max": 20,
+  "step": 1,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
